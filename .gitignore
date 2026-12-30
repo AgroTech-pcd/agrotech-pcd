@@ -1,8 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+.venv/
+
+# Flutter
+.dart_tool/
+build/
+
+# Model files
 *.pt
 *.h5
 *.keras
 *.tflite
 *.onnx
+
+# Database and photos
 *.db
 uploads/
 data/images/
